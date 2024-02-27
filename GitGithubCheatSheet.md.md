@@ -304,3 +304,5 @@ git stash pop
 ~~~sh
 git stash drop
 ~~~
+
+<p align="right">(<a href="#top">back to top</a>)
