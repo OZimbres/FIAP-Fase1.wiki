@@ -1,4 +1,4 @@
-<p align="left">(<a href="./Home">Home</a>)</p>
+<p align="left"><a href="./Home">Home</a></p>
 <div name="top">
   <h1 align=center>Git Cheat Sheet</h1>
 </div>
