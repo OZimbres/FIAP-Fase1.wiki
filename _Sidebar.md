@@ -1,6 +1,4 @@
-<details close>
-    <summary><a href="">HOME</a></summary>
-</details>
+<h1><a href="">HOME</a></h1>
 
 <details close>
     <summary><a href="">FIAP</a></summary>
