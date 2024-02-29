@@ -1,2 +1,1 @@
-<p align=center>Créditos</p>
 <p align=center><a href="https://github.com/LoriaLawrenceZ">LoriaLawrenceZ</a> | <a href="">Membro 2</a> | <a href="">Membro 3</a> | <a href="">Membro 4</a> | <a href="">Membro 5</a> | <a href="">Membro 6</a></p>
