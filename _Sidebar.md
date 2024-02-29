@@ -1,11 +1,14 @@
-<h1><a href="">HOME</a></h1>
+<h1><a href="https://github.com/OZimbres/FIAP-Fase1/wiki">HOME</a></h1>
 
 <h1><a href="">FIAP</a></h1>
 <ul>
     <li><a href="">Atividades</a></li>
 </ul>
 
-<h1><a href="">CONTEÚDOS</a></h1>
+<h1>CONTEÚDOS</h1>
+
+Acesse a página de [conteúdos](https://github.com/OZimbres/FIAP-Fase1/wiki/CONTEUDOS) para ter uma ideia sobre o que se trata cada página e o que você pode aguardar e econtrar nelas!
+
 <ul>
     <li><a href="">Plano de Estudos</a></li>
     <li><a href="">Tutoriais</a></li>
